@@ -90,6 +90,15 @@ This is a measurement of the serialized data only, not a complete prompt
 that TOON always uses fewer tokens. UTF-8 byte counts are also reported
 separately; bytes and tokens are not interchangeable.
 
+## My conclusion
+
+If I were choosing a default format for an application, I would keep JSON as
+the source of truth because its compatibility and tooling are hard to beat. For
+LLM prompts, I would convert to TOON when the payload contains many uniform
+records and a count with the target model's tokenizer confirms a real benefit.
+The sample's 26.3% reduction is encouraging, but I would measure my actual
+prompt before making that choice.
+
 ## Run the comparison and tests
 
 Requires Python 3.10 or newer.
